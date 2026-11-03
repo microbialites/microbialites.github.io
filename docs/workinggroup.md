@@ -21,6 +21,7 @@ permalink: /working_group/
 
 | Date | Session | Topic | Resources |
 | --- | ---: | --- | --- |
+| November 3, 2026 | 15 | Living, Biomineralizing Microbial Systems: How Do We Incorporate Them? | [Meeting Minutes](https://docs.google.com/document/d/1vhpceNV3aS6u7T23-F4i5F4q8x5fdDKZUWXLcfey8yc/edit?usp=sharing) |
 | October 20, 2026 | 14 | Ingesting Data From the Literature. | [Meeting Minutes](https://docs.google.com/document/d/1hQSi7rVlBUJKmh-r56pX-zKMVQrvgvzViWtq-NAGkOk/edit?usp=sharing) |
 | October 6, 2026 | 13 | “Lumpers and Splitters”: What constitutes a record? | [Meeting Minutes](https://docs.google.com/document/d/1joVVXaeVjafN10VyYZMDTP79U2OBQbuaCdHnQf4ZyA4/edit?usp=drive_link) |
 | September 22, 2026 | 12 | Welcome back! Progress on the Database Web App | [Meeting Minutes](https://docs.google.com/document/d/1XRoPLNFo2XtlLVvwZ7o6-f-zmfZVXzcVbWIqj3bGcng/edit?tab=t.0#heading=h.u3lhov8fhzw2) |
