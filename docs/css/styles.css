@@ -381,6 +381,32 @@ li + li {
   border-bottom: 0;
 }
 
+.working-group-table {
+  width: 100%;
+}
+
+.working-group-table th:first-child,
+.working-group-table td:first-child {
+  text-align: center;
+}
+
+.working-group-table th:nth-child(2),
+.working-group-table td:nth-child(2) {
+  text-align: left;
+  white-space: nowrap;
+}
+
+.working-group-table td:last-child a {
+  color: #0000ee;
+  text-decoration-color: currentColor;
+  text-decoration-thickness: auto;
+  text-underline-offset: auto;
+}
+
+.working-group-table td:last-child a:visited {
+  color: #551a8b;
+}
+
 input,
 select,
 textarea {

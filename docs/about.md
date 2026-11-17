@@ -111,7 +111,7 @@ permalink: /about/
         Integrate comments from community and develop working PostgreSQL
         backend with dynamic, web-based front-end.
       </td>
-      <td>Spring and Summer, 2026</td>
+      <td>On-going</td>
     </tr>
     <tr class="pure-table-odd">
       <td>
@@ -121,6 +121,10 @@ permalink: /about/
       </td>
       <td>On-going</td>
     </tr>
+    <tr>
+      <td>Successfully achieve NASA funding support.</td>
+      <td>COMPLETE, November, 2026</td>
+    </tr>
   </tbody>
 </table>
 
@@ -128,6 +132,9 @@ permalink: /about/
 
 <p>To date this work has been supported by the:</p>
 <ul>
+  <li>
+    NASA SCUBED, Solar System Science grant: <i>A Microbialites Database to Support Solar System Science</i>, Proposal number: 25-SCUBED25_1-0531
+  </li>
   <li>
     The National Science Foundation's <a href = "https://access-ci.org/">Access Ecosystem</a> and <a href = "https://docs.jetstream-cloud.org/">JetStream2</a> cloud computing resources for scientists
   </li>
