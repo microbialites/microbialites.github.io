@@ -21,6 +21,7 @@ permalink: /working_group/
 
 | Session | Date | Topic | Status |
 | :---: | :--- | :--- | :--- |
+| 17 | 12/15/2026 | Database Demo | [Minutes](https://docs.google.com/document/d/1Tenx6TOISCE-fOu4K24tYLbeg7Pb-S_9cY8G02PJqbM/edit?usp=sharing) |
 | 16 | 11/17/2026 | Living, Biomineralizing Microbial Systems: How Do We Incorporate Them? Part 2 | [Minutes](https://docs.google.com/document/d/1hI0CPx3paRbp7Gw1s4j72ejy8SS3O9vpf3xs8SwEFnI/edit?usp=sharing) |
 | 15 | 11/03/2026 | Living, Biomineralizing Microbial Systems: How Do We Incorporate Them? | [Minutes](https://docs.google.com/document/d/1vhpceNV3aS6u7T23-F4i5F4q8x5fdDKZUWXLcfey8yc/edit?usp=sharing) |
 | 14 | 10/20/2026 | Ingesting Data From the Literature. | [Minutes](https://docs.google.com/document/d/1hQSi7rVlBUJKmh-r56pX-zKMVQrvgvzViWtq-NAGkOk/edit?usp=sharing) |
